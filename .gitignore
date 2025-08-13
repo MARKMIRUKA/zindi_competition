@@ -1,0 +1,15 @@
+# Ignore virtual environments
+zindi_env/
+
+# Ignore data files
+data/
+datasets/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore model weights
+models/
+*.pth
+*.pt
